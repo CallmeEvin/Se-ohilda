@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evin — Blog Musical</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/95/61/40/95614003aae0198c6208f7bdaff87a4e.jpg">
+</head>
+<body>
+  <section id="vi">
+    <div class="vi-box">
+      <button class="vi-skip" onclick="skipVideo()">Saltar →</button>
+      <div class="vi-frame">
+        <video
+          id="vi-video"
+          autoplay
+          playsinline
+          style="width:100%; height:100%; object-fit:cover; border-radius:12px; display:block;"
+          onended="skipVideo()"
+        >
+          <source src="Img/VIDEO.mp4" type="video/mp4" />
+          Tu navegador no soporta video HTML5.
+        </video>
+        </div>
+      <div class="vi-foot">
+        <div class="vi-bar-track"><div class="vi-bar-fill" id="vi-fill"></div></div>
+        <span class="vi-label">El blog abre en <span id="vi-count">60</span>s</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar is-fixed-top blog-nav" role="navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item brand" href="#">
+          <span class="brand-e">E</span><span class="brand-vin">vin</span>
+        </a>
+        <a role="button" class="navbar-burger" id="burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
+          <span></span><span></span><span></span>
+        </a>
+      </div>
+      <div id="navMenu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item nav-lnk" href="#intro">Inicio</a>
+          <a class="navbar-item nav-lnk" href="#historia">Historia</a>
+          <a class="navbar-item nav-lnk" href="#feeling">Lo que siento</a>
+          <a class="navbar-item nav-lnk" href="#artistas">Artistas</a>
+          <a class="navbar-item nav-lnk" href="#conexion">Conexión</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO REACT ═══ -->
+  <div id="react-hero"></div>
+
+  <!-- ═══ MAIN ═══ -->
+  <main class="site-main">
+
+    <!-- INTRO -->
+    <section class="bs" id="intro">
+      <div class="container narrow">
+        <div class="eyebrow reveal">🎵 Música &amp; Vida</div>
+        <h2 class="post-title reveal">La música que<br/><em>me llena por dentro</em></h2>
+        <div class="post-meta reveal">
+          <span>Por Evin León</span><span class="dot">·</span>
+          <span>Mayo 2026</span><span class="dot">·</span>
+          <span>8 min de lectura</span>
+        </div>
+        <div class="fimg-wrap reveal">
+          <img src="https://i1-e.pinimg.com/736x/1a/86/89/1a8689dd6f81e7e144fa89ceca86f0fd.jpg" alt="Guitarra vintage" class="fimg" />
+          <p class="img-cap">El origen de todo — una guitarra, un abuelo, y un niño curioso</p>
+        </div>
+        <div class="prose reveal">
+          <p class="dropcap">Hola, mi nombre es <strong>Evin</strong>. Quiero empezar este blog contándoles algo que define gran parte de quién soy: mi amor por la música. No es solo algo que me gusta… es algo que de verdad me <em>apasiona profundamente</em>. La música para mí no es simplemente escuchar canciones, es sentirlas, vivirlas, dejar que te acompañen en cada momento del día.</p>
+          <p>Es de esas cosas que uno no puede explicar del todo con palabras, pero sabe que están grabadas muy adentro, casi como parte del alma.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="bs alt" id="historia">
+      <div class="container narrow">
+        <div class="eyebrow reveal">El origen</div>
+        <h3 class="sec-title reveal">Un abuelo con guitarra<br/>y un niño con curiosidad</h3>
+        <div class="prose reveal">
+          <p>Puede que te preguntes: ¿de dónde salió esta "obsesión"? Bueno, todo empieza en mi familia. Mi abuelo, <strong>Julio León</strong>, es un gran músico. De verdad, de esos que no solo tocan por tocar, sino que transmiten algo especial cada vez que agarran una guitarra. Yo le tengo muchísimo respeto. Aunque ya está viejito, sigue teniendo un talento increíble.</p>
+          <p>Recuerdo que cuando era pequeño, me quedaba viéndolo tocar como si fuera magia pura. Era de esas cosas que te atrapan sin que te des cuenta, que te dejan con la boca abierta.</p>
+        </div>
+        <div class="anec-card reveal">
+          <div class="anec-emoji">😅</div>
+          <div class="anec-body"><strong>Una vez intenté tocar su guitarra… y la terminé rompiendo.</strong> Obviamente me regañaron. Pero hoy lo recuerdo con gracia. Creo que ese momento dice mucho: desde pequeño ya tenía esa curiosidad, esas ganas de acercarme a la música.</div>
+        </div>
+        <div class="iimg reveal">
+          <img src="https://i1-e.pinimg.com/1200x/09/c5/bd/09c5bde09c34718394c1950987ca7ab4.jpg" alt="Guitarra clásica" />
+        </div>
+        <div class="prose reveal">
+          <p>Con el tiempo, mi papá también tuvo mucho que ver. Poco a poco me fue metiendo más en ese mundo, no de forma forzada, sino como una puerta que se iba abriendo sola con cada canción que sonaba en casa. Y cuando cumplí <strong>5 años</strong>, empecé a cantar.</p>
+          <p>Desde pequeño me llamaban mucho los escenarios. Cuando tenía 6 o 7 años participaba en actividades donde podía cantar. A veces me invitaban a eventos, otras veces era solo por gusto. Ni recuerdo si me pagaban o lo hacía gratis. Pero eso no importaba. Cantar me hacía sentir <em>completamente vivo</em>.</p>
+          <p>Pero la vida te va llevando por otros caminos. Poco a poco fui dejando de cantar, no porque dejara de gustarme, sino porque las responsabilidades llegaron. Si soy sincero, llevo unos 2 o 3 años sin cantar en serio.</p>
+        </div>
+        <blockquote class="pq reveal">"Y aquí entre nosotros… siento que nací con ese talento."</blockquote>
+        <div class="hbar reveal">
+          <span class="hb-label">Hoy en día</span>
+          <span class="hb-text">Paso más tiempo <em>escuchando música</em> que haciéndola — pero esa chispa nunca se fue.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LO QUE SIENTO -->
+    <section class="bs" id="feeling">
+      <div class="container narrow">
+        <div class="eyebrow reveal">Lo que siento</div>
+        <h3 class="sec-title reveal">Demasiada música,<br/>y aun así nunca es suficiente</h3>
+        <div class="iimg reveal">
+          <img src="Img/IMG_20201025_102933.jpg" alt="Audífonos música" />
+        </div>
+        <div class="prose reveal">
+          <p>Siento que hasta ahora he oído demasiada música, y aun así siento que me falta. La música para mí es algo que me <strong>llena el ser por completo</strong>. No es metáfora, lo digo en serio. Si escucho una canción triste, me voy a sentir igual que esa canción — tristeza real, no actuada. Mi estado de ánimo y la música son lo mismo, se mueven juntos como si fueran uno solo.</p>
+          <p>Lo que más me sorprende de mí mismo es esto: cuando empiezo a escuchar un género en específico, ese género va a <em>tomar mi vida del todo durante todo el día</em>. No es que lo ponga de fondo — es que me convierte en eso. Si estoy con jazz, me vuelvo contemplativo, lento, observador. Si estoy con funk, quiero moverme, reír, bailar. Si estoy con algo melancólico, necesito la ventana, el silencio entre canciones, pensar.</p>
+          <p>Hasta el día de hoy sería imposible decirles toda la música que he escuchado. Sería como intentar contar las estrellas. Pero sí puedo hablarles de los artistas que más me han marcado, los que siento que me representan de alguna forma, los que cuando los escucho digo: <em>"sí, esto soy yo"</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTISTAS -->
+    <section class="bs alt" id="artistas">
+      <div class="container">
+        <div class="eyebrow reveal" style="text-align:center">Los que me definen</div>
+        <h3 class="sec-title reveal" style="text-align:center">Los artistas que<br/>llevan mi nombre</h3>
+        <div class="artists-grid">
+
+          <div class="acard reveal">
+            <div class="acard-num">01</div>
+            <div class="acard-img"><img src="https://i1-e.pinimg.com/736x/e7/b3/0b/e7b30b05feafb072cf2a5f020b6e863d.jpg" alt="Nujabes" /></div>
+            <div class="acard-body">
+              <h4>Nujabes</h4>
+              <p>El alma del lo-fi antes de que existiera ese nombre. Sus beats son como leer un libro bajo la lluvia. Hay una paz que solo Nujabes sabe dar — algo espiritual que va más allá del sonido y llega directo a donde guardas los sentimientos.</p>
+              <span class="atag">Lo-fi · Jazz Hip-Hop · Chill</span>
+            </div>
+          </div>
+
+          <div class="acard reveal">
+            <div class="acard-num">02</div>
+            <div class="acard-img"><img src="https://i1-e.pinimg.com/736x/d8/91/46/d891469710607175dd8ae285c0b02df5.jpg" alt="Jamiroquai" /></div>
+            <div class="acard-body">
+              <h4>Jamiroquai</h4>
+              <p>Funk, jazz, soul y algo que no tiene nombre. Cuando escucho a Jamiroquai me dan ganas de moverme, de estar en los años 90 en una ciudad que no conozco pero que siento completamente familiar en los huesos.</p>
+              <span class="atag">Funk · Nu Jazz · Soul</span>
+            </div>
+          </div>
+
+          <div class="acard reveal">
+            <div class="acard-num">03</div>
+            <div class="acard-img"><img src="https://i1-e.pinimg.com/1200x/7e/1f/ab/7e1fabc34020b6e7981c80e185d90e5c.jpg" alt="Michael Jackson" /></div>
+            <div class="acard-body">
+              <h4>Michael Jackson</h4>
+              <p>No hay forma de crecer sin que MJ te toque. Es universal, imposible de ignorar. Hay canciones suyas que te hacen querer bailar y llorar al mismo tiempo, y eso es un talento que no se aprende, se nace con él o no existe.</p>
+              <span class="atag">Pop · R&amp;B · Leyenda</span>
+            </div>
+          </div>
+
+          <div class="acard reveal">
+            <div class="acard-num">04</div>
+            <div class="acard-img"><img src="https://i.pinimg.com/736x/84/1d/4b/841d4ba3c6b0c3b494b21afd29788ee2.jpg" alt="Queen" /></div>
+            <div class="acard-body">
+              <h4>Queen</h4>
+              <p>Hay bandas y hay Queen — no se puede comparar. Freddie Mercury era algo que ocurre una sola vez en la historia. Cada álbum es un universo diferente y todos son perfectos a su manera. Son la razón por la que el rock existe con mayúscula.</p>
+              <span class="atag">Rock · Glam · Épico</span>
+            </div>
+          </div>
+
+          <div class="acard reveal">
+            <div class="acard-num">05</div>
+            <div class="acard-img"><img src="https://i.pinimg.com/736x/a6/46/13/a64613c53bcd94e07f5845c923e415ac.jpg" alt="Mac DeMarco" /></div>
+            <div class="acard-body">
+              <h4>Mac DeMarco</h4>
+              <p>Jangle, pereza, nostalgia y algo completamente auténtico. Mac suena como tardes largas sin nada que hacer, y ese silencio lleno de nada somehow means everything cuando lo pones a sonar al final de un día sin forma.</p>
+              <span class="atag">Indie · Jangle Pop · Lo-fi</span>
+            </div>
+          </div>
+
+          <div class="acard reveal">
+            <div class="acard-num">06</div>
+            <div class="acard-img"><img src="https://i1-e.pinimg.com/1200x/e4/95/37/e4953792bd739a5c8a6aa93832999ce4.jpg" alt="Players y Her's" /></div>
+            <div class="acard-body">
+              <h4>Players &amp; Her's</h4>
+              <p>Dos nombres, un mismo universo indie de canciones que te hacen sentir en una película de los 80. Her's carga algo trágico y hermoso al mismo tiempo — una banda que se fue demasiado pronto pero que dejó canciones para siempre.</p>
+              <span class="atag">Indie Pop · Dream · Synth</span>
+            </div>
+          </div>
+
+          <div class="acard reveal">
+            <div class="acard-num">07</div>
+            <div class="acard-img"><img src="https://i.pinimg.com/736x/9b/cc/dd/9bccddd970660e8b93da9287261a72d8.jpg" alt="Tyler the Creator" /></div>
+            <div class="acard-body">
+              <h4>Tyler, the Creator</h4>
+              <p>Nadie hace lo que Tyler hace. Cada álbum es un personaje, una película, una vida completa. Flower Boy, Igor, Call Me If You Get Lost — cada uno es una etapa que reconozco en mí mismo. Tyler me enseñó que el arte no tiene que pedir permiso.</p>
+              <span class="atag">Hip-Hop · Neo-Soul · Art Rap</span>
+            </div>
+          </div>
+
+          <!-- JOSE JOSE — especial -->
+          <div class="acard special reveal">
+            <div class="acard-num special-num">★</div>
+            <div class="acard-img"><img src="https://i.pinimg.com/736x/70/94/57/7094573a2b2cb2150650b24af9636230.jpg" alt="José José" /></div>
+            <div class="acard-body">
+              <h4>José José <span class="special-badge">Especial</span></h4>
+              <p>Este es diferente a todos los demás. José José no es solo un artista para mí — es una <em>conexión que va más allá de la música</em>. Viene de mi familia, de esas canciones que sonaban de fondo en casa cuando era niño sin que yo supiera lo que escuchaba. Su voz tiene algo que no se puede describir con palabras. Cuando escucho "El Triste" o "Gavilán o Paloma", siento que el tiempo se detiene por completo y todo lo demás deja de existir por un momento. Es como si la canción te hablara directo al alma, sin pedir permiso, sin avisar. José José me recuerda que la música más poderosa no necesita modernidad ni producción elaborada — solo necesita <em>verdad</em>.</p>
+              <span class="atag">Balada · Bolero · Alma · Memoria</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONEXIÓN / CIERRE -->
+    <section class="bs" id="conexion">
+      <div class="container narrow">
+        <div class="eyebrow reveal">Para cerrar</div>
+        <h3 class="sec-title reveal">La música también es<br/><em>una forma de conectar</em></h3>
+        <div class="iimg reveal">
+          <img src="Img/IMG_20180718_172356.jpg" alt="Concierto con luces" />
+        </div>
+        <div class="prose reveal">
+          <p>Hay momentos en los que me dan ganas de volver a cantar, de soltar la voz como antes. Esa chispa sigue ahí, nunca se fue del todo. Solo está esperando el momento correcto, o quizás la persona correcta que la despierte.</p>
+          <p>Y hay algo curioso sobre mí que quiero que sepas: si alguna vez me escuchas cantar o tararear una canción frente a ti, considéralo algo importante. <strong>No lo hago con cualquiera.</strong> Si lo hago, significa que te tengo confianza, que me siento cómodo contigo, que eres alguien especial para mí.</p>
+          <p>Porque para mí, la música no es solo entretenimiento. Es el idioma con el que proceso el mundo. Es mi forma de entender lo que siento cuando no encuentro palabras. Es lo que me conecta con mi abuelo, con mi papá, con versiones anteriores de mí mismo que ya no existen pero que viven en cada canción que escuché entonces.</p>
+        </div>
+        <blockquote class="pq final reveal">"La música… también es eso: una forma de conectar."</blockquote>
+        <p class="firma reveal">— Evin León</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-brand"><span class="brand-e">E</span>vin</span>
+        <span class="footer-copy">Blog personal · 2026 · Hecho con música y amor</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- React + Babel -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="main.js"></script>
+  <script type="text/babel" src="hero.jsx"></script>
+</body>
+</html>
